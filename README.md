@@ -9,30 +9,38 @@ I have experience in web application development, backend development, database 
 
 I'm continuously improving my software engineering skills and building practical projects.
 
+
 ## Technical Skills
 
-**Programming Languages**
+### Programming Languages
 - PHP
 - JavaScript
 - Python
 - HTML5
 - CSS3
 
-**Frameworks & Technologies**
-- React.js
-- Node.js
-- TypeScript
-
-**Database**
+### Database
 - MySQL
-- PostgreSQL
+- PostgreSQL (Learning)
 
-**Tools & Platforms**
+### Data Analytics
+- KNIME
+- Microsoft Power BI
+- Microsoft Excel
+- Data Analysis
+
+### Development Tools
 - Git
 - GitHub
+- Visual Studio Code
+
+## Currently Learning
+- TypeScript
+- React.js
+- Node.js
 - Docker
-- KNIME
-- Power BI
+- Backend Development
+
 
 ## Professional Experience
 
