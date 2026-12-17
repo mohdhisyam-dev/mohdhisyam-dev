@@ -1,16 +1,70 @@
-## Hi there 👋
 
-<!--
-**mohdhisyam-dev/mohdhisyam-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammad Hisyam Sharipuddin 👋
 
-Here are some ideas to get you started:
+### Software Developer | Computer Science Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science graduate specializing in Internet Computing from Universiti Sultan Zainal Abidin (UniSZA).
+
+I have experience in web application development, backend development, database management, data processing, and IT infrastructure.
+
+I'm continuously improving my software engineering skills and building practical projects.
+
+## Technical Skills
+
+**Programming Languages**
+- PHP
+- JavaScript
+- Python
+- HTML5
+- CSS3
+
+**Frameworks & Technologies**
+- React.js
+- Node.js
+- TypeScript
+
+**Database**
+- MySQL
+- PostgreSQL
+
+**Tools & Platforms**
+- Git
+- GitHub
+- Docker
+- KNIME
+- Power BI
+
+## Professional Experience
+
+**Department of Statistics Malaysia (DOSM)**
+- Web-based file upload and management system development.
+- Data processing and transformation using KNIME.
+- Data analysis and dashboard development using Power BI.
+
+**URI Technology Centre**
+- Web application development using PHP and MySQL.
+- IoT-based smart water monitoring system.
+- Windows Server, Active Directory and Group Policy.
+
+## Featured Projects
+
+- Customer Segmentation Analysis – Python, K-Means, DBSCAN.
+- Bakery Inventory System – PHP, MySQL, Java.
+- DOSM Upload Management System – PHP, MySQL.
+- Automated Data Processing – KNIME, Microsoft Excel.
+
+## Career Interests
+
+- Software Engineering
+- Backend Development
+- Full-Stack Development
+- Web Application Development
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/mohammad-hisyam-sharipuddin
+- GitHub: https://github.com/mohdhisyam-dev
+
+---
+
+*Always learning. Always building.*
