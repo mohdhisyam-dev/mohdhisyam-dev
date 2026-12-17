@@ -54,12 +54,35 @@ I'm continuously improving my software engineering skills and building practical
 - IoT-based smart water monitoring system.
 - Windows Server, Active Directory and Group Policy.
 
+
 ## Featured Projects
 
-- Customer Segmentation Analysis – Python, K-Means, DBSCAN.
-- Bakery Inventory System – PHP, MySQL, Java.
-- DOSM Upload Management System – PHP, MySQL.
-- Automated Data Processing – KNIME, Microsoft Excel.
+### 1. Customer Segmentation Analysis
+- Python
+- K-Means Clustering
+- DBSCAN
+- Data Analysis
+
+### 2. DOSM Upload Management System
+- PHP
+- MySQL
+- Web Application Development
+
+### 3. Automated Data Processing Workflow
+- KNIME
+- Microsoft Excel
+- Data Transformation
+
+### 4. Bakery Inventory Management System
+- PHP
+- MySQL
+- Java
+
+### 5. Smart Water Monitoring System
+- ESP32
+- IoT
+- Sensors
+
 
 ## Career Interests
 
